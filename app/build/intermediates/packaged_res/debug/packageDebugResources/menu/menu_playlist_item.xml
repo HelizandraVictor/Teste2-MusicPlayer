@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        ID: action_add_songs_to_playlist
+        Título: "Adicionar Músicas"
+        Este ID é verificado no seu PlaylistAdapter para mostrar uma mensagem ao usuário.
+    -->
+    <item
+        android:id="@+id/action_add_songs_to_playlist"
+        android:title="Adicionar Músicas" />
+
+
+    <!--
+        ID: action_delete_playlist
+        Título: "Apagar Playlist"
+        Este ID é verificado no seu PlaylistAdapter para mostrar o diálogo de confirmação de exclusão.
+    -->
+    <item
+        android:id="@+id/action_delete_playlist"
+        android:title="Apagar Playlist" />
+
+</menu>

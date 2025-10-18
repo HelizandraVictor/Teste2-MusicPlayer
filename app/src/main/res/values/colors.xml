@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ✅ NOVA COR ADICIONADA -->
+    <color name="teal_200">#80CBC4</color>
+
+    <color name="teal_700">#00695C</color>
+
+    <!-- NOVAS CORES PARA O PLAYER (contraste com fundo preto) -->
+    <color name="player_primary_text">#FFFFFFFF</color> <!-- Branco puro -->
+    <color name="player_secondary_text">#CCFFFFFF</color> <!-- Branco semi-transparente -->
+    <color name="player_accent">#FF6D00</color> <!-- Laranja vibrante -->
+    <color name="player_accent_secondary">#BB86FC</color> <!-- Roxo claro -->
+    <color name="player_seekbar_progress">#FF6D00</color> <!-- Laranja -->
+    <color name="player_seekbar_track">#666666</color> <!-- Cinza médio -->
+    <color name="player_seekbar_thumb">#FFFFFF</color> <!-- Branco -->
+    <color name="player_button_background">#FF6D00</color> <!-- Laranja -->
+    <color name="player_button_icon">#000000</color> <!-- Preto (para botões coloridos) -->
+</resources>

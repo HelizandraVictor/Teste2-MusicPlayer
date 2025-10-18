@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#121212"
+    android:padding="16dp"
+    tools:ignore="MissingDefaultResource">
+
+    <!-- Coluna ESQUERDA - Player de Música -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <!-- Capa do Álbum (Maior no landscape) -->
+        <ImageView
+            android:id="@+id/imageAlbum"
+            android:layout_width="280dp"
+            android:layout_height="280dp"
+            android:background="@drawable/circle_background"
+            android:padding="32dp"
+            android:src="@drawable/ic_music_note"
+            android:scaleType="centerInside"
+            android:contentDescription="Album cover" />
+
+        <!-- Informações da Música -->
+        <TextView
+            android:id="@+id/textSongTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Imagine"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/textArtist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="John Lennon"
+            android:textColor="#B3B3B3"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp" />
+
+        <!-- Container do SeekBar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:id="@+id/textStartTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0:00"
+                android:textColor="#B3B3B3"
+                android:textSize="14sp"
+                android:layout_marginEnd="12dp" />
+
+            <SeekBar
+                android:id="@+id/seekBar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:progress="0"
+                android:thumbTint="#FFFFFF"
+                android:progressTint="#03DAC5" />
+
+            <TextView
+                android:id="@+id/textEndTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3:03"
+                android:textColor="#B3B3B3"
+                android:textSize="14sp"
+                android:layout_marginStart="12dp" />
+        </LinearLayout>
+
+        <!-- Controles de Música -->
+        <LinearLayout
+            android:id="@+id/layoutControls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="32dp">
+
+            <ImageButton
+                android:id="@+id/btnShuffle"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:src="@drawable/ic_shuffle"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:tint="#FFFFFF"
+                android:layout_margin="4dp"
+                tools:ignore="UseAppTint" />
+
+            <ImageButton
+                android:id="@+id/btnPrev"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:src="@drawable/ic_skip_previous"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:tint="#FFFFFF"
+                android:layout_margin="4dp"
+                tools:ignore="UseAppTint" />
+
+            <ImageButton
+                android:id="@+id/btnPlayPause"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:src="@drawable/baseline_play_circle_24"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:tint="#FFFFFF"
+                android:layout_margin="8dp"
+                tools:ignore="UseAppTint" />
+
+            <ImageButton
+                android:id="@+id/btnNext"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:src="@drawable/ic_skip_next"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:tint="#FFFFFF"
+                android:layout_margin="4dp"
+                tools:ignore="UseAppTint" />
+
+            <ImageButton
+                android:id="@+id/btnRepeat"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:src="@drawable/ic_repeat"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:layout_margin="4dp"
+                app:tint="#FFFFFF" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Divider Vertical -->
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="#333333"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp" />
+
+    <!-- Coluna DIREITA - Lista de Músicas -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Cabeçalho da Lista -->
+        <TextView
+            android:id="@+id/textSongsLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lista de Músicas"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:background="#1E1E1E" />
+
+        <!-- Lista de Músicas -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerSongs"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:scrollbars="vertical" />
+
+    </LinearLayout>
+
+</LinearLayout>

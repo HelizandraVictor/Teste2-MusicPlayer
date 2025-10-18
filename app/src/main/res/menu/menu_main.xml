@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_create_playlist"
+        android:title="Criar Playlist"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_view_playlists"
+        android:title="Ver Playlists Criadas"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_details"
+        android:title="Detalhes da música"
+        app:showAsAction="never" />
+</menu>

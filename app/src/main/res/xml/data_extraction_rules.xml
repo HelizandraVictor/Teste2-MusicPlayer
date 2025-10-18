@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!--
+            Este bloco define as regras para o Backup na Nuvem do Android.
+            Por padrão, a maioria dos dados do aplicativo são incluídos.
+            A configuração abaixo mantém o comportamento padrão, mas de forma explícita.
+            Você pode adicionar tags <include> ou <exclude> aqui se precisar de regras
+            mais específicas no futuro.
+        -->
+        <include domain="root" />
+        <include domain="file" />
+        <include domain="database" />
+        <include domain="sharedpref" />
+        <include domain="external" />
+    </cloud-backup>
+    <device-transfer>
+        <!--
+            Este bloco define as regras para transferências de dispositivo para dispositivo (D2D).
+            A configuração abaixo inclui todos os dados mencionados, que é o
+            comportamento padrão e recomendado para garantir uma migração de usuário suave.
+        -->
+        <include domain="root" />
+        <include domain="file" />
+        <include domain="database" />
+        <include domain="sharedpref" />
+        <include domain="external" />
+    </device-transfer>
+</data-extraction-rules>

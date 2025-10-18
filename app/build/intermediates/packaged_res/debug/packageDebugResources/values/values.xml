@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="player_accent">#FF6D00</color>
+    <color name="player_accent_secondary">#BB86FC</color>
+    <color name="player_button_background">#FF6D00</color>
+    <color name="player_button_icon">#000000</color>
+    <color name="player_primary_text">#FFFFFFFF</color>
+    <color name="player_secondary_text">#CCFFFFFF</color>
+    <color name="player_seekbar_progress">#FF6D00</color>
+    <color name="player_seekbar_thumb">#FFFFFF</color>
+    <color name="player_seekbar_track">#666666</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00695C</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name" translatable="false">Teste2</string>
+    <style name="Base.Theme.Teste2" parent="Theme.Material3.DayNight">
+        
+        <item name="colorPrimary">#1E1E1E</item> 
+        <item name="colorOnPrimary">#FFFFFF</item> 
+        <item name="colorPrimaryContainer">#121212</item> 
+        <item name="colorOnPrimaryContainer">#FFFFFF</item>
+
+        
+        <item name="colorSecondary">#03DAC5</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="DialogCornerShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="MaterialAlertDialog_Rounded" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        
+        <item name="shapeAppearanceOverlay">@style/DialogCornerShape</item>
+    </style>
+    <style name="Theme.Teste2" parent="Base.Theme.Teste2"/>
+    <style name="Theme.Teste2.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar"/>
+    <style name="Theme.Teste2.PopupOverlay" parent="ThemeOverlay.AppCompat.Light"/>
+</resources>

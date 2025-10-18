@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    tools:context=".teste2.view.PlaylistActivity"> <!-- ✅ CORRIGIDO: "View" para "view" -->
+
+    <!-- Toolbar que será controlada pela PlaylistActivity -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_playlist_list"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#1E1E1E"
+        app:title="Minhas Playlists"
+        app:titleTextColor="@android:color/white" />
+
+    <!-- FrameLayout para permitir sobrepor a ProgressBar e o TextView de "lista vazia" -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- RecyclerView para mostrar a lista de playlists -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view_playlists"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            tools:listitem="@layout/item_playlist"
+            tools:visibility="visible" />
+
+        <!-- TextView para quando não houver nenhuma playlist -->
+        <TextView
+            android:id="@+id/text_empty_view_playlists"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Nenhuma playlist criada ainda."
+            android:textColor="#B3B3B3"
+            android:textSize="16sp"
+            android:visibility="gone"
+            tools:visibility="gone" />
+
+    </FrameLayout>
+
+</LinearLayout>

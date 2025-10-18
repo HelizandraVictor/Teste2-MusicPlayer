@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- TEMA PRINCIPAL DO APLICATIVO -->
+    <!-- Ele define as cores e remove a ActionBar padrão -->
+    <style name="Base.Theme.Teste2" parent="Theme.Material3.DayNight">
+        <!-- Cores principais do App (tema escuro) -->
+        <item name="colorPrimary">#1E1E1E</item> <!-- Cor da Toolbar -->
+        <item name="colorOnPrimary">#FFFFFF</item> <!-- Cor do texto sobre a cor primária -->
+        <item name="colorPrimaryContainer">#121212</item> <!-- Cor de fundo do App -->
+        <item name="colorOnPrimaryContainer">#FFFFFF</item>
+
+        <!-- Cor de destaque (para botões, seekbar, etc.) -->
+        <item name="colorSecondary">#03DAC5</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <!-- Barra de Status transparente para um visual mais moderno -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        <!-- Remove a ActionBar padrão que o Android cria -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Define o tema final do aplicativo -->
+    <style name="Theme.Teste2" parent="Base.Theme.Teste2" />
+
+
+    <!-- === INÍCIO DAS NOVAS MUDANÇAS === -->
+    <!-- ESTILOS ADICIONAIS NECESSÁRIOS PARA A TOOLBAR -->
+
+    <!--
+        Estilo para a AppBar (a barra que contém a Toolbar).
+        Ele define a cor do tema da barra em si.
+    -->
+    <style name="Theme.Teste2.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <!--
+        Estilo para o menu Popup (o menu de 3 pontos).
+        Garante que o fundo do menu suspenso seja claro ou escuro,
+        combinando com o tema geral.
+    -->
+    <style name="Theme.Teste2.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+    <!-- === FIM DAS NOVAS MUDANÇAS === -->
+    <!-- ============================================= -->
+    <!--  ✅ CÓDIGO PARA ADICIONAR AO SEU themes.xml   -->
+    <!-- ============================================= -->
+
+    <!-- Estilo para o Dialog com cantos arredondados -->
+    <style name="MaterialAlertDialog_Rounded" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <!-- Aplica a forma customizada definida abaixo -->
+        <item name="shapeAppearanceOverlay">@style/DialogCornerShape</item>
+    </style>
+
+    <!-- Define a forma dos cantos do diálogo -->
+    <style name="DialogCornerShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>
+
+
+

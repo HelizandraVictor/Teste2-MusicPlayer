@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="12dp"
+    android:paddingEnd="8dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:background="?attr/selectableItemBackground">
+
+    <ImageView
+        android:id="@+id/image_album_art_item"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/default_album_art" /> <ImageView
+    android:id="@+id/button_song_options"
+    android:layout_width="40dp"
+    android:layout_height="40dp"
+    android:padding="8dp"
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:src="@drawable/ic_more_vert"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:tint="@android:color/darker_gray" />
+
+    <TextView
+        android:id="@+id/textDuracao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="4dp"
+        android:textColor="@android:color/darker_gray"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/button_song_options"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="3:45" />
+
+    <TextView
+        android:id="@+id/textTituloMusica"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="?android:attr/textColorPrimary"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@id/textArtistaMusica"
+        app:layout_constraintEnd_toStartOf="@id/textDuracao"
+        app:layout_constraintStart_toEndOf="@id/image_album_art_item"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:text="Nome Muito Longo da Música Que Vai Ser Cortado" />
+
+    <TextView
+        android:id="@+id/textArtistaMusica"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="?android:attr/textColorSecondary"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/textTituloMusica"
+        app:layout_constraintStart_toStartOf="@id/textTituloMusica"
+        app:layout_constraintTop_toBottomOf="@id/textTituloMusica"
+        tools:text="Nome do Artista" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

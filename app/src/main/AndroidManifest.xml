@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+
+    package="com.example.teste2">
+
+
+
+    <!-- PERMISSÕES ESSENCIAIS (O seu código aqui já estava perfeito) -->
+
+    <uses-permission
+
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+
+    <application
+
+        android:allowBackup="true"
+
+        android:dataExtractionRules="@xml/data_extraction_rules"
+
+        android:fullBackupContent="@xml/backup_rules"
+
+        android:icon="@mipmap/ic_launcher"
+
+        android:label="@string/app_name"
+
+        android:roundIcon="@mipmap/ic_launcher_round"
+
+        android:supportsRtl="true"
+
+        android:theme="@style/Theme.Teste2"
+
+        tools:targetApi="31">
+
+
+
+        <!-- ✅ ACTIVITY PRINCIPAL (TELA DE INÍCIO) -->
+
+        <!-- CORRIGIDO: Adicionado '.' antes de 'view.MainActivity' -->
+
+        <activity
+
+            android:name="com.example.teste2.teste2.view.MainActivity"
+
+            android:exported="true"
+
+            android:launchMode="singleTop"
+
+            android:screenOrientation="portrait"
+
+            tools:ignore="LockedOrientationActivity">
+
+            <intent-filter>
+
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+
+        </activity>
+
+
+
+        <!-- ACTIVITY DA LISTA DE BUSCA -->
+
+        <!-- CORRIGIDO: Adicionado '.' nos atributos 'name' e 'parentActivityName' -->
+
+        <activity
+
+            android:name="com.example.teste2.teste2.view.MusicListActivity"
+
+            android:exported="false"
+
+            android:parentActivityName="com.example.teste2.teste2.view.MainActivity"
+
+            android:screenOrientation="portrait"
+
+            tools:ignore="LockedOrientationActivity" />
+
+
+
+        <!-- ACTIVITY DA LISTA DE PLAYLISTS -->
+
+        <!-- CORRIGIDO: Adicionado '.' nos atributos 'name' e 'parentActivityName' -->
+
+        <activity
+
+            android:name="com.example.teste2.teste2.view.PlaylistActivity"
+
+            android:exported="false"
+
+            android:parentActivityName="com.example.teste2.teste2.view.MainActivity"
+
+            android:screenOrientation="portrait"
+
+            tools:ignore="LockedOrientationActivity" />
+
+
+
+        <!-- ACTIVITY DE DETALHES DA PLAYLIST -->
+
+        <!-- CORRIGIDO: Adicionado '.' nos atributos 'name' e 'parentActivityName' -->
+
+        <activity
+
+            android:name="com.example.teste2.teste2.view.PlaylistDetailsActivity"
+
+            android:exported="false"
+
+            android:parentActivityName="com.example.teste2.teste2.view.PlaylistActivity"
+
+            android:screenOrientation="portrait"
+
+            tools:ignore="LockedOrientationActivity" />
+
+
+
+        <!-- ✅✅✅ ACTIVITY EM FALTA (ADICIONADA) ✅✅✅ -->
+
+        <!-- Esta activity é necessária para a função "Adicionar Músicas" -->
+
+        <activity
+
+            android:name="com.example.teste2.teste2.view.SelectMusicActivity"
+
+            android:exported="false"
+
+            android:parentActivityName="com.example.teste2.teste2.view.PlaylistActivity"
+
+            android:screenOrientation="portrait"
+
+            tools:ignore="LockedOrientationActivity" />
+
+
+
+        <!-- SERVIÇO DE MÍDIA -->
+
+        <!-- CORRIGIDO: Adicionado '.' antes de 'service.MusicService' -->
+
+        <service
+
+            android:name="com.example.teste2.teste2.service.MusicService"
+
+            android:enabled="true"
+
+            android:exported="false"
+
+            android:foregroundServiceType="mediaPlayback">
+
+            <intent-filter>
+
+                <action android:name="android.media.browse.MediaBrowserService" />
+
+            </intent-filter>
+
+        </service>
+
+
+
+        <!-- RECEIVER PARA BOTÕES DE MÍDIA (Já estava correto) -->
+
+        <receiver
+
+            android:name="androidx.media.session.MediaButtonReceiver"
+
+            android:exported="true">
+
+            <intent-filter>
+
+                <action android:name="android.intent.action.MEDIA_BUTTON" />
+
+            </intent-filter>
+
+        </receiver>
+
+
+
+    </application>
+
+
+
+</manifest>
